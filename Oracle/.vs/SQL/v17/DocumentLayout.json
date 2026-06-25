@@ -1,0 +1,201 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\project datab\\Oracle\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E13C2CEA-15B1-42AA-8C31-3789BB19D7B7}|SQL\\SQL.csproj|e:\\project datab\\oracle\\sql\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E13C2CEA-15B1-42AA-8C31-3789BB19D7B7}|SQL\\SQL.csproj|solutionrelative:sql\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E13C2CEA-15B1-42AA-8C31-3789BB19D7B7}|SQL\\SQL.csproj|E:\\project datab\\Oracle\\sql\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E13C2CEA-15B1-42AA-8C31-3789BB19D7B7}|SQL\\SQL.csproj|solutionrelative:sql\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E13C2CEA-15B1-42AA-8C31-3789BB19D7B7}|SQL\\SQL.csproj|E:\\project datab\\Oracle\\sql\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E13C2CEA-15B1-42AA-8C31-3789BB19D7B7}|SQL\\SQL.csproj|solutionrelative:sql\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E13C2CEA-15B1-42AA-8C31-3789BB19D7B7}|SQL\\SQL.csproj|E:\\project datab\\Oracle\\sql\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E13C2CEA-15B1-42AA-8C31-3789BB19D7B7}|SQL\\SQL.csproj|solutionrelative:sql\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E13C2CEA-15B1-42AA-8C31-3789BB19D7B7}|SQL\\SQL.csproj|E:\\project datab\\Oracle\\sql\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E13C2CEA-15B1-42AA-8C31-3789BB19D7B7}|SQL\\SQL.csproj|solutionrelative:sql\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E13C2CEA-15B1-42AA-8C31-3789BB19D7B7}|SQL\\SQL.csproj|E:\\project datab\\Oracle\\sql\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E13C2CEA-15B1-42AA-8C31-3789BB19D7B7}|SQL\\SQL.csproj|solutionrelative:sql\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E13C2CEA-15B1-42AA-8C31-3789BB19D7B7}|SQL\\SQL.csproj|E:\\project datab\\Oracle\\sql\\addmedicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E13C2CEA-15B1-42AA-8C31-3789BB19D7B7}|SQL\\SQL.csproj|solutionrelative:sql\\addmedicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E13C2CEA-15B1-42AA-8C31-3789BB19D7B7}|SQL\\SQL.csproj|E:\\project datab\\Oracle\\sql\\homeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E13C2CEA-15B1-42AA-8C31-3789BB19D7B7}|SQL\\SQL.csproj|solutionrelative:sql\\homeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E13C2CEA-15B1-42AA-8C31-3789BB19D7B7}|SQL\\SQL.csproj|E:\\project datab\\Oracle\\sql\\addmedicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E13C2CEA-15B1-42AA-8C31-3789BB19D7B7}|SQL\\SQL.csproj|solutionrelative:sql\\addmedicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E13C2CEA-15B1-42AA-8C31-3789BB19D7B7}|SQL\\SQL.csproj|E:\\project datab\\Oracle\\sql\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E13C2CEA-15B1-42AA-8C31-3789BB19D7B7}|SQL\\SQL.csproj|solutionrelative:sql\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E13C2CEA-15B1-42AA-8C31-3789BB19D7B7}|SQL\\SQL.csproj|E:\\project datab\\Oracle\\sql\\homeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E13C2CEA-15B1-42AA-8C31-3789BB19D7B7}|SQL\\SQL.csproj|solutionrelative:sql\\homeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "login.cs",
+              "DocumentMoniker": "E:\\project datab\\Oracle\\SQL\\login.cs",
+              "RelativeDocumentMoniker": "SQL\\login.cs",
+              "ToolTip": "E:\\project datab\\Oracle\\SQL\\login.cs",
+              "RelativeToolTip": "SQL\\login.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAApwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T19:19:16.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "login.cs [Design]",
+              "DocumentMoniker": "E:\\project datab\\Oracle\\SQL\\login.cs",
+              "RelativeDocumentMoniker": "SQL\\login.cs",
+              "ToolTip": "E:\\project datab\\Oracle\\SQL\\login.cs [Design]",
+              "RelativeToolTip": "SQL\\login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T19:24:49.941Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Homeform.cs [Design]",
+              "DocumentMoniker": "E:\\project datab\\Oracle\\SQL\\Homeform.cs",
+              "RelativeDocumentMoniker": "SQL\\Homeform.cs",
+              "ToolTip": "E:\\project datab\\Oracle\\SQL\\Homeform.cs [Design]",
+              "RelativeToolTip": "SQL\\Homeform.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T19:58:05.524Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\project datab\\Oracle\\SQL\\Program.cs",
+              "RelativeDocumentMoniker": "SQL\\Program.cs",
+              "ToolTip": "E:\\project datab\\Oracle\\SQL\\Program.cs",
+              "RelativeToolTip": "SQL\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T19:59:03.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "addmedicine.cs [Design]",
+              "DocumentMoniker": "E:\\project datab\\Oracle\\SQL\\addmedicine.cs",
+              "RelativeDocumentMoniker": "SQL\\addmedicine.cs",
+              "ToolTip": "E:\\project datab\\Oracle\\SQL\\addmedicine.cs [Design]",
+              "RelativeToolTip": "SQL\\addmedicine.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T17:49:54.948Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Homeform.cs",
+              "DocumentMoniker": "E:\\project datab\\Oracle\\SQL\\Homeform.cs",
+              "RelativeDocumentMoniker": "SQL\\Homeform.cs",
+              "ToolTip": "E:\\project datab\\Oracle\\SQL\\Homeform.cs",
+              "RelativeToolTip": "SQL\\Homeform.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAADFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T17:50:01.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "E:\\project datab\\Oracle\\SQL\\Form2.cs",
+              "RelativeDocumentMoniker": "SQL\\Form2.cs",
+              "ToolTip": "E:\\project datab\\Oracle\\SQL\\Form2.cs [Design]",
+              "RelativeToolTip": "SQL\\Form2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T17:50:20.748Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "E:\\project datab\\Oracle\\SQL\\Form2.cs",
+              "RelativeDocumentMoniker": "SQL\\Form2.cs",
+              "ToolTip": "E:\\project datab\\Oracle\\SQL\\Form2.cs",
+              "RelativeToolTip": "SQL\\Form2.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAIAwwBoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T17:50:27.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "E:\\project datab\\Oracle\\SQL\\Form1.cs",
+              "RelativeDocumentMoniker": "SQL\\Form1.cs",
+              "ToolTip": "E:\\project datab\\Oracle\\SQL\\Form1.cs [Design]",
+              "RelativeToolTip": "SQL\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T17:50:42.474Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "E:\\project datab\\Oracle\\SQL\\Form1.cs",
+              "RelativeDocumentMoniker": "SQL\\Form1.cs",
+              "ToolTip": "E:\\project datab\\Oracle\\SQL\\Form1.cs",
+              "RelativeToolTip": "SQL\\Form1.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAApwGsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T17:50:46.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "addmedicine.cs",
+              "DocumentMoniker": "E:\\project datab\\Oracle\\SQL\\addmedicine.cs",
+              "RelativeDocumentMoniker": "SQL\\addmedicine.cs",
+              "ToolTip": "E:\\project datab\\Oracle\\SQL\\addmedicine.cs",
+              "RelativeToolTip": "SQL\\addmedicine.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAApwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T17:56:44.544Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

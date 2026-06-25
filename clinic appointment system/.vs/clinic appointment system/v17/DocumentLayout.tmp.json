@@ -1,0 +1,118 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\project datab\\clinic appointment system\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\add patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\add patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\update_appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\update_appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\update_appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\update_appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|e:\\project datab\\clinic appointment system\\clinic appointment system\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\new appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\new appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\appointment.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\appointment.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\delete appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\delete appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\daily appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\daily appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\new appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\new appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\add doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\add doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\delete doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\delete doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\update doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\update doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\update.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\update.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\delete patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\delete patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\add patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\add patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\delete doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\delete doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\delete appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\delete appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\update doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\update doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\update patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\update patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\daily appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\daily appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\add doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\add doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\update.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\update.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\view patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\view patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"

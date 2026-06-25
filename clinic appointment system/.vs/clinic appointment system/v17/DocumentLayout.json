@@ -1,0 +1,615 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\project datab\\clinic appointment system\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|e:\\project datab\\clinic appointment system\\clinic appointment system\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\update_appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\update_appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\new appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\new appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\appointment.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\appointment.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\delete appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\delete appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\daily appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\daily appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\add patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\add patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\new appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\new appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\add doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\add doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\delete doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\delete doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\update doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\update doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\update.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\update.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\delete patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\delete patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\add patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\add patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\delete doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\delete doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\delete appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\delete appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\update doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\update doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\update patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\update patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\update_appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\update_appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\daily appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\daily appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\add doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\add doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\update.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\update.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\view patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\view patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\delete patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\delete patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\update patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\update patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|E:\\project datab\\clinic appointment system\\clinic appointment system\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AFA2375-5855-4549-A19D-9AD8F9999454}|clinic appointment system\\clinic appointment system.csproj|solutionrelative:clinic appointment system\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appointment.Designer.cs",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\appointment.Designer.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\appointment.Designer.cs",
+              "ToolTip": "E:\\project datab\\clinic appointment system\\clinic appointment system\\appointment.Designer.cs",
+              "RelativeToolTip": "clinic appointment system\\appointment.Designer.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAiwEUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T05:47:43.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appointment.cs [Design]",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\appointment.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\appointment.cs",
+              "ToolTip": "E:\\project datab\\clinic appointment system\\clinic appointment system\\appointment.cs [Design]",
+              "RelativeToolTip": "clinic appointment system\\appointment.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T05:46:19.002Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "new appointment.cs",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\new appointment.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\new appointment.cs",
+              "ToolTip": "E:\\project datab\\clinic appointment system\\clinic appointment system\\new appointment.cs",
+              "RelativeToolTip": "clinic appointment system\\new appointment.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAYwB0AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T04:18:13.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "daily appointment.cs",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\daily appointment.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\daily appointment.cs",
+              "ToolTip": "E:\\project datab\\clinic appointment system\\clinic appointment system\\daily appointment.cs",
+              "RelativeToolTip": "clinic appointment system\\daily appointment.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAuwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T17:39:49.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Update_Appointment.cs",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Update_Appointment.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\Update_Appointment.cs",
+              "ToolTip": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Update_Appointment.cs",
+              "RelativeToolTip": "clinic appointment system\\Update_Appointment.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAADcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T16:54:11.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Update_Appointment.cs [Design]",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Update_Appointment.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\Update_Appointment.cs",
+              "ToolTip": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Update_Appointment.cs [Design]",
+              "RelativeToolTip": "clinic appointment system\\Update_Appointment.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T16:54:08.237Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Update Patient.cs",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Update Patient.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\Update Patient.cs",
+              "ToolTip": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Update Patient.cs",
+              "RelativeToolTip": "clinic appointment system\\Update Patient.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAuwDUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T12:48:18.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Update Doctor.cs",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Update Doctor.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\Update Doctor.cs",
+              "ToolTip": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Update Doctor.cs",
+              "RelativeToolTip": "clinic appointment system\\Update Doctor.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAuwDMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T12:27:31.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Delete appointment.cs",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Delete appointment.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\Delete appointment.cs",
+              "ToolTip": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Delete appointment.cs",
+              "RelativeToolTip": "clinic appointment system\\Delete appointment.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAwDoAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T12:20:25.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Delete Patient.cs",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Delete Patient.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\Delete Patient.cs",
+              "ToolTip": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Delete Patient.cs",
+              "RelativeToolTip": "clinic appointment system\\Delete Patient.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAAAE4AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T10:21:35.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Delete Doctor.cs",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Delete Doctor.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\Delete Doctor.cs",
+              "ToolTip": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Delete Doctor.cs",
+              "RelativeToolTip": "clinic appointment system\\Delete Doctor.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAQwEMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T09:11:26.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "add doctor.cs",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\add doctor.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\add doctor.cs",
+              "ToolTip": "E:\\project datab\\clinic appointment system\\clinic appointment system\\add doctor.cs",
+              "RelativeToolTip": "clinic appointment system\\add doctor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T10:44:09.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Program.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\Program.cs",
+              "ToolTip": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Program.cs",
+              "RelativeToolTip": "clinic appointment system\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T06:17:33.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Doctor.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\Doctor.cs",
+              "ToolTip": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Doctor.cs",
+              "RelativeToolTip": "clinic appointment system\\Doctor.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T21:08:44.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Dashboard.cs",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Dashboard.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\Dashboard.cs",
+              "ToolTip": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Dashboard.cs",
+              "RelativeToolTip": "clinic appointment system\\Dashboard.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAIA0wCUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T21:04:04.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Login.cs",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Login.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\Login.cs",
+              "ToolTip": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Login.cs",
+              "RelativeToolTip": "clinic appointment system\\Login.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAmwD8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T20:58:31.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "main.cs",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\main.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\main.cs",
+              "ToolTip": "E:\\project datab\\clinic appointment system\\clinic appointment system\\main.cs",
+              "RelativeToolTip": "clinic appointment system\\main.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAmwA4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T20:55:41.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "add patient.cs",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\add patient.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\add patient.cs",
+              "ToolTip": "E:\\project datab\\clinic appointment system\\clinic appointment system\\add patient.cs",
+              "RelativeToolTip": "clinic appointment system\\add patient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T20:36:21.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Signup.cs",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Signup.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\Signup.cs",
+              "ToolTip": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Signup.cs",
+              "RelativeToolTip": "clinic appointment system\\Signup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T00:41:38.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Update.cs",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Update.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\Update.cs",
+              "ToolTip": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Update.cs",
+              "RelativeToolTip": "clinic appointment system\\Update.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAuwF4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T14:46:11.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Update Doctor.cs [Design]",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Update Doctor.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\Update Doctor.cs",
+              "ToolTip": "E:\\clinic\\clinic appointment system\\clinic appointment system\\Update Doctor.cs [Design]",
+              "RelativeToolTip": "..\\..\\clinic\\clinic appointment system\\clinic appointment system\\Update Doctor.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-21T20:05:31.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Patient.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\Patient.cs",
+              "ToolTip": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Patient.cs",
+              "RelativeToolTip": "clinic appointment system\\Patient.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAwDYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-04-21T14:23:35.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Signup.cs [Design]",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Signup.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\Signup.cs",
+              "ToolTip": "E:\\clinic\\clinic appointment system\\clinic appointment system\\Signup.cs [Design]",
+              "RelativeToolTip": "..\\..\\clinic\\clinic appointment system\\clinic appointment system\\Signup.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T19:34:53.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Login.cs [Design]",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Login.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\Login.cs",
+              "ToolTip": "E:\\clinic\\clinic appointment system\\clinic appointment system\\Login.cs [Design]",
+              "RelativeToolTip": "..\\..\\clinic\\clinic appointment system\\clinic appointment system\\Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T19:34:25.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "daily appointment.cs [Design]",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\daily appointment.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\daily appointment.cs",
+              "ToolTip": "E:\\clinic\\clinic appointment system\\clinic appointment system\\daily appointment.cs [Design]",
+              "RelativeToolTip": "..\\..\\clinic\\clinic appointment system\\clinic appointment system\\daily appointment.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T18:40:03.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Delete appointment.cs [Design]",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Delete appointment.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\Delete appointment.cs",
+              "ToolTip": "E:\\clinic\\clinic appointment system\\clinic appointment system\\Delete appointment.cs [Design]",
+              "RelativeToolTip": "..\\..\\clinic\\clinic appointment system\\clinic appointment system\\Delete appointment.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T18:39:21.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "new appointment.cs [Design]",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\new appointment.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\new appointment.cs",
+              "ToolTip": "E:\\project datab\\clinic appointment system\\clinic appointment system\\new appointment.cs [Design]",
+              "RelativeToolTip": "clinic appointment system\\new appointment.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T18:38:24.072Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Delete Doctor.cs [Design]",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Delete Doctor.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\Delete Doctor.cs",
+              "ToolTip": "E:\\clinic\\clinic appointment system\\clinic appointment system\\Delete Doctor.cs [Design]",
+              "RelativeToolTip": "..\\..\\clinic\\clinic appointment system\\clinic appointment system\\Delete Doctor.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T18:37:23.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "add doctor.cs [Design]",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\add doctor.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\add doctor.cs",
+              "ToolTip": "E:\\clinic\\clinic appointment system\\clinic appointment system\\add doctor.cs [Design]",
+              "RelativeToolTip": "..\\..\\clinic\\clinic appointment system\\clinic appointment system\\add doctor.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T18:36:51.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Doctor.cs [Design]",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Doctor.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\Doctor.cs",
+              "ToolTip": "E:\\clinic\\clinic appointment system\\clinic appointment system\\Doctor.cs [Design]",
+              "RelativeToolTip": "..\\..\\clinic\\clinic appointment system\\clinic appointment system\\Doctor.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T18:36:16.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "View patient.cs [Design]",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\View patient.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\View patient.cs",
+              "ToolTip": "E:\\clinic\\clinic appointment system\\clinic appointment system\\View patient.cs [Design]",
+              "RelativeToolTip": "..\\..\\clinic\\clinic appointment system\\clinic appointment system\\View patient.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T18:35:44.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Delete Patient.cs [Design]",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Delete Patient.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\Delete Patient.cs",
+              "ToolTip": "E:\\clinic\\clinic appointment system\\clinic appointment system\\Delete Patient.cs [Design]",
+              "RelativeToolTip": "..\\..\\clinic\\clinic appointment system\\clinic appointment system\\Delete Patient.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T18:35:14.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Update Patient.cs [Design]",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Update Patient.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\Update Patient.cs",
+              "ToolTip": "E:\\clinic\\clinic appointment system\\clinic appointment system\\Update Patient.cs [Design]",
+              "RelativeToolTip": "..\\..\\clinic\\clinic appointment system\\clinic appointment system\\Update Patient.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T18:34:37.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "add patient.cs [Design]",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\add patient.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\add patient.cs",
+              "ToolTip": "E:\\clinic\\clinic appointment system\\clinic appointment system\\add patient.cs [Design]",
+              "RelativeToolTip": "..\\..\\clinic\\clinic appointment system\\clinic appointment system\\add patient.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T18:34:09.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Patient.cs [Design]",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Patient.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\Patient.cs",
+              "ToolTip": "E:\\clinic\\clinic appointment system\\clinic appointment system\\Patient.cs [Design]",
+              "RelativeToolTip": "..\\..\\clinic\\clinic appointment system\\clinic appointment system\\Patient.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-04-20T18:33:52.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Dashboard.cs [Design]",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Dashboard.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\Dashboard.cs",
+              "ToolTip": "E:\\clinic\\clinic appointment system\\clinic appointment system\\Dashboard.cs [Design]",
+              "RelativeToolTip": "..\\..\\clinic\\clinic appointment system\\clinic appointment system\\Dashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T18:33:04.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Update.cs [Design]",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\Update.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\Update.cs",
+              "ToolTip": "E:\\clinic\\clinic appointment system\\clinic appointment system\\Update.cs [Design]",
+              "RelativeToolTip": "..\\..\\clinic\\clinic appointment system\\clinic appointment system\\Update.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T18:32:03.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "main.cs [Design]",
+              "DocumentMoniker": "E:\\project datab\\clinic appointment system\\clinic appointment system\\main.cs",
+              "RelativeDocumentMoniker": "clinic appointment system\\main.cs",
+              "ToolTip": "E:\\clinic\\clinic appointment system\\clinic appointment system\\main.cs [Design]",
+              "RelativeToolTip": "..\\..\\clinic\\clinic appointment system\\clinic appointment system\\main.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T18:31:38.223Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

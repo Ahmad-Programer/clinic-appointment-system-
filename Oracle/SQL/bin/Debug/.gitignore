@@ -1,0 +1,9 @@
+oraociei11.dll
+bin/
+obj/
+Debug/
+Release/
+*.dll
+*.exe
+*.pdb
+.vs/

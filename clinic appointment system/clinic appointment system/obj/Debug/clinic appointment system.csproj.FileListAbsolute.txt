@@ -1,0 +1,53 @@
+E:\clinic\clinic appointment system\clinic appointment system\obj\Debug\clinic appointment system.csproj.AssemblyReference.cache
+E:\clinic\clinic appointment system\clinic appointment system\obj\Debug\clinic_appointment_system.add_doctor.resources
+E:\clinic\clinic appointment system\clinic appointment system\obj\Debug\clinic_appointment_system.Dashboard.resources
+E:\clinic\clinic appointment system\clinic appointment system\obj\Debug\clinic_appointment_system.Delete_Doctor.resources
+E:\clinic\clinic appointment system\clinic appointment system\obj\Debug\clinic_appointment_system.Delete_Patient.resources
+E:\clinic\clinic appointment system\clinic appointment system\obj\Debug\clinic_appointment_system.Doctor.resources
+E:\clinic\clinic appointment system\clinic appointment system\obj\Debug\clinic_appointment_system.Login.resources
+E:\clinic\clinic appointment system\clinic appointment system\obj\Debug\clinic_appointment_system.main.resources
+E:\clinic\clinic appointment system\clinic appointment system\obj\Debug\clinic_appointment_system.Patient.resources
+E:\clinic\clinic appointment system\clinic appointment system\obj\Debug\clinic_appointment_system.Properties.Resources.resources
+E:\clinic\clinic appointment system\clinic appointment system\obj\Debug\clinic_appointment_system.Signup.resources
+E:\clinic\clinic appointment system\clinic appointment system\obj\Debug\clinic_appointment_system.Update_Doctor.resources
+E:\clinic\clinic appointment system\clinic appointment system\obj\Debug\clinic_appointment_system.Update_Patient.resources
+E:\clinic\clinic appointment system\clinic appointment system\obj\Debug\clinic_appointment_system.Update.resources
+E:\clinic\clinic appointment system\clinic appointment system\obj\Debug\clinic appointment system.csproj.GenerateResource.cache
+E:\clinic\clinic appointment system\clinic appointment system\obj\Debug\clinic appointment system.csproj.CoreCompileInputs.cache
+E:\clinic\clinic appointment system\clinic appointment system\bin\Debug\clinic appointment system.exe.config
+E:\clinic\clinic appointment system\clinic appointment system\bin\Debug\clinic appointment system.exe
+E:\clinic\clinic appointment system\clinic appointment system\bin\Debug\clinic appointment system.pdb
+E:\clinic\clinic appointment system\clinic appointment system\obj\Debug\clinic appointment system.exe
+E:\clinic\clinic appointment system\clinic appointment system\obj\Debug\clinic appointment system.pdb
+E:\clinic\clinic appointment system\clinic appointment system\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+E:\clinic\clinic appointment system\clinic appointment system\bin\Debug\Oracle.ManagedDataAccess.dll
+E:\clinic\clinic appointment system\clinic appointment system\bin\Debug\System.Buffers.dll
+E:\clinic\clinic appointment system\clinic appointment system\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+E:\clinic\clinic appointment system\clinic appointment system\bin\Debug\System.Formats.Asn1.dll
+E:\clinic\clinic appointment system\clinic appointment system\bin\Debug\System.Memory.dll
+E:\clinic\clinic appointment system\clinic appointment system\bin\Debug\System.Numerics.Vectors.dll
+E:\clinic\clinic appointment system\clinic appointment system\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+E:\clinic\clinic appointment system\clinic appointment system\bin\Debug\System.Text.Encodings.Web.dll
+E:\clinic\clinic appointment system\clinic appointment system\bin\Debug\System.Text.Json.dll
+E:\clinic\clinic appointment system\clinic appointment system\bin\Debug\System.Threading.Tasks.Extensions.dll
+E:\clinic\clinic appointment system\clinic appointment system\bin\Debug\System.ValueTuple.dll
+E:\clinic\clinic appointment system\clinic appointment system\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+E:\clinic\clinic appointment system\clinic appointment system\bin\Debug\System.Buffers.xml
+E:\clinic\clinic appointment system\clinic appointment system\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+E:\clinic\clinic appointment system\clinic appointment system\bin\Debug\System.Formats.Asn1.xml
+E:\clinic\clinic appointment system\clinic appointment system\bin\Debug\System.Memory.xml
+E:\clinic\clinic appointment system\clinic appointment system\bin\Debug\System.Numerics.Vectors.xml
+E:\clinic\clinic appointment system\clinic appointment system\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+E:\clinic\clinic appointment system\clinic appointment system\bin\Debug\System.Text.Encodings.Web.xml
+E:\clinic\clinic appointment system\clinic appointment system\bin\Debug\System.Text.Json.xml
+E:\clinic\clinic appointment system\clinic appointment system\bin\Debug\System.Threading.Tasks.Extensions.xml
+E:\clinic\clinic appointment system\clinic appointment system\bin\Debug\System.ValueTuple.xml
+E:\clinic\clinic appointment system\clinic appointment system\obj\Debug\clinic appointment system.csproj.SuggestedBindingRedirects.cache
+E:\clinic\clinic appointment system\clinic appointment system\obj\Debug\clinic appointment system.exe.config
+E:\clinic\clinic appointment system\clinic appointment system\obj\Debug\clinic_appointment_system.txtPI.resources
+E:\clinic\clinic appointment system\clinic appointment system\obj\Debug\clinic_appointment_system.appointment.resources
+E:\clinic\clinic appointment system\clinic appointment system\obj\Debug\clinic_appointment_system.daily_appointment.resources
+E:\clinic\clinic appointment system\clinic appointment system\obj\Debug\clinic_appointment_system.Delete_appointment.resources
+E:\clinic\clinic appointment system\clinic appointment system\obj\Debug\clinic_appointment_system.new_appointment.resources
+E:\clinic\clinic appointment system\clinic appointment system\obj\Debug\clinic_appointment_system.Update_Appointment.resources
+E:\clinic\clinic appointment system\clinic appointment system\obj\Debug\clinic a.2E915309.Up2Date
